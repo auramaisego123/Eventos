@@ -1,0 +1,10 @@
+name: Eventos
+version: "1.0"
+main: br.eventos.EventosPlugin
+api-version: "26.3"
+commands:
+  evento: { description: Entrar ou sair do evento, usage: "/evento [sair]" }
+  time: { description: Escolher o time }
+  eventoadm: { description: Painel de eventos, permission: eventos.admin, usage: "/eventoadm [holo|removerholo|porta|vanish|lista|kit <nome>]" }
+permissions:
+  eventos.admin: { default: op }

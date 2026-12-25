@@ -1,0 +1,13 @@
+# "eventos" no servidor de eventos | "lobby" no servidor B
+modo: eventos
+limite: 50
+status:
+  host: 127.0.0.1   # no lobby: IP do servidor de eventos
+  porta: 8765
+servidor-eventos: eventos   # nome no proxy (Velocity/BungeeCord)
+# %player% vira o nome do vencedor. Ajuste para o seu plugin de economia/chaves.
+recompensas:
+  dinheiro-comando: "eco give %player% %valor%"
+  chave-comando: "crate key give %player% evento %valor%"
+  dinheiro: 1000
+  chaves: 0
